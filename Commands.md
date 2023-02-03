@@ -26,7 +26,7 @@ Compost's commands are centered around its config. If you wish to purely edit th
 
 * `/raised query chat`
 
-  * Queries the position of the chat relative to the HUD.
+  * Queries the position of the chat.
 
 ***
 
@@ -38,4 +38,4 @@ Compost's commands are centered around its config. If you wish to purely edit th
 
 * `/raised set chat <value>`
 
-  * Sets the position of the chat relative to the HUD.
+  * Sets the position of the chat.
