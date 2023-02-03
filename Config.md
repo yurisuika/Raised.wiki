@@ -8,7 +8,7 @@ The position of the HUD vertically. Vanilla position is _0_, but Raised's defaul
 
 **Chat**
 
-The position of the chat vertically. The chat will automatically move with the rest of the HUD, but you can use this to offset the position. Default is _0_.
+The position of the chat vertically. Default is _0_. You may wish to set this to the same value as the HUD.
 
 ***
 
