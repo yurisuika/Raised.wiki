@@ -11,8 +11,8 @@ As Raised moves around the HUD elements, other mods may or may not move their HU
 | Mod                                                                                                       | Fabric       | Forge        |
 | --------------------------------------------------------------------------------------------------------- |:------------:|:------------:|
 | [Appleskin](https://www.curseforge.com/minecraft/mc-mods/appleskin)                                       | Internal     | Compatible   |
-| [Arrows Info](https://www.curseforge.com/minecraft/mc-mods/arrows-info)                                   | Internal     | N/A          |
-| [AutoHud](https://www.curseforge.com/minecraft/mc-mods/auto-hud)                                          | External     | N/A          |
+| [Arrows Info](https://www.curseforge.com/minecraft/mc-mods/arrows-info)                                   | External     | N/A          |
+| [AutoHud](https://www.curseforge.com/minecraft/mc-mods/auto-hud)                                          | Compatible   | N/A          |
 | [BackSlot](https://www.curseforge.com/minecraft/mc-mods/backslot)                                         | Incompatible | N/A          |
 | [BerdinskiyBear's Armor HUD](https://www.curseforge.com/minecraft/mc-mods/berdinskiybears-armor-hud)      | Compatible   | N/A          |
 | [Botania](https://www.curseforge.com/minecraft/mc-mods/botania)                                           | Internal     | Internal     |
