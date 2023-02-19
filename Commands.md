@@ -4,10 +4,6 @@ Compost's commands are centered around its config. If you wish to purely edit th
 
 **Config**
 
-* `/raised config enable <value>`
-
-  * Sets the enabling of Raised to _true_ or _false_.
-
 * `/raised config reload`
 
   * Reloads the config.
