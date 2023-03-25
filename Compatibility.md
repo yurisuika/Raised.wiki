@@ -4,7 +4,7 @@ As Raised moves around the HUD elements, other mods may or may not move their HU
 
 **External** support means mods support Raised on their end! So far, these are all done with Fabric's Object Share!
 
-**Compatible** mods work without any modification on Raised's end.
+**Compatible** mods work without any modification on Raised's end or use Forge hooks.
 
 **Incompatible** mods place their HUD elements via mixins. These cannot be modified by Raised.
 
