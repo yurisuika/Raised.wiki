@@ -18,6 +18,7 @@ As Raised moves around the HUD elements, other mods may or may not move their HU
 | [Botania](https://www.curseforge.com/minecraft/mc-mods/botania)                                           | Internal     | Internal     |
 | [Create](https://www.curseforge.com/minecraft/mc-mods/create)                                             | Internal     | Internal     |
 | [Detail Armor Bar](https://www.curseforge.com/minecraft/mc-mods/detail-armor-bar)                         | Internal     | Internal     |
+| [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight-fabric)                   | Internal     | Compatible   |
 | [Health Overlay](https://www.curseforge.com/minecraft/mc-mods/health-overlay-fabric)                      | Internal     | Internal     |
 | [Inventorio](https://www.curseforge.com/minecraft/mc-mods/inventorio)                                     | Internal     | Internal     |
 | [Inventory Profiles Next](https://www.curseforge.com/minecraft/mc-mods/inventoryprofilesnext)             | Internal     | Internal     |
