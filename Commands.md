@@ -1,7 +1,3 @@
-Compost's commands are centered around its config. If you wish to purely edit the config via JSON, then only the first command will be useful to you. Otherwise, the rest allow for in-game configuration!
-
-***
-
 **Config**
 
 * `/raised config reload`
