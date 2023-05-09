@@ -32,6 +32,10 @@ Compost's commands are centered around its config. If you wish to purely edit th
 
   * Sets the position of the HUD.
 
+    * **value** : An integer value of the distance the HUD is raised.
+
 * `/raised set chat <value>`
 
   * Sets the position of the chat.
+
+    * **value** : An integer value of the distance the chat is raised.
