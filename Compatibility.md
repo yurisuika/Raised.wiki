@@ -1,3 +1,5 @@
+**Known Mod Compatibility**
+
 As Raised moves around the HUD elements, other mods may or may not move their HUD elements with it! Some have support explicitly added by Raised, some support Raised (or naturally work with it), and others sadly conflict with Raised as they are. Check out this list to find out!
 
 **Internal** support means mods are supported by mixins within Raised that force their components to move with the vanilla HUD.
@@ -25,3 +27,21 @@ As Raised moves around the HUD elements, other mods may or may not move their HU
 | [LevelHearts](https://www.curseforge.com/minecraft/mc-mods/levelhearts)                                   | N/A          | Internal     |
 | [microDurability](https://www.curseforge.com/minecraft/mc-mods/microdurability)                           | External     | N/A          |
 | [Quark](https://www.curseforge.com/minecraft/mc-mods/quark)                                               | N/A          | Internal     |
+
+***
+
+**Adding Compatibility**
+
+To get the values for the HUD and Chat offset on Fabric, you can use ObjectShare!
+
+You can do something [like this](https://github.com/yurisuika/Raised/pull/9) to get the values:
+
+```java
+int y = this.scaledHeight - 23;
+if (FabricLoader.getInstance().getObjectShare().get("raised:hud") instanceof Integer distance) {
+	y -= distance;
+}
+```
+
+Use `raised:hud` for the bulk of the HUD and `raised:chat` specifically for the chat! Of course, positive values indicate raised elements and negative lowered ones. Vanilla elements not affected by Raised are the boss bar, the scoreboard, titles, and other elements not directly related to the positioning of the hotbar.
+***
