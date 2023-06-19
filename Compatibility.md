@@ -18,6 +18,7 @@ As Raised moves around the HUD elements, other mods may or may not move their HU
 | [BackSlot](https://www.curseforge.com/minecraft/mc-mods/backslot)                                         | Incompatible | N/A          |
 | [BerdinskiyBear's Armor HUD](https://www.curseforge.com/minecraft/mc-mods/berdinskiybears-armor-hud)      | Compatible   | N/A          |
 | [Botania](https://www.curseforge.com/minecraft/mc-mods/botania)                                           | Internal     | Internal     |
+| [Colorful Hearts](https://curseforge.com/minecraft/mc-mods/colorful-hearts)                               | Compatible   | Compatible   |
 | [Create](https://www.curseforge.com/minecraft/mc-mods/create)                                             | Internal     | Internal     |
 | [Detail Armor Bar](https://www.curseforge.com/minecraft/mc-mods/detail-armor-bar)                         | Internal     | Internal     |
 | [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight-fabric)                   | Internal     | Compatible   |
