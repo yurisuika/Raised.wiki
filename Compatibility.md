@@ -2,7 +2,7 @@
 
 As Raised moves around the HUD elements, other mods may or may not move their HUD elements with it! Some have support explicitly added by Raised, some support Raised (or naturally work with it), and others sadly conflict with Raised as they are. Check out this list to find out!
 
-**Internal** support means mods are supported by mixins within Raised that force their components to move with the vanilla HUD.
+**Internal** support means mods are supported by mixins within Raised that force their components to move with the vanilla HUD. As of version 2.0.0, these are done via modular add-ons.
 
 **External** support means mods support Raised on their end! So far, these are all done with Fabric's Object Share!
 
