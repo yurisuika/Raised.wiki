@@ -46,6 +46,8 @@ As Raised moves around the HUD elements, other mods may or may not move their HU
 | [LevelHearts](https://www.curseforge.com/minecraft/mc-mods/levelhearts)                                   | Internal     | Internal     | Internal     | Internal     | -            | Internal     | Internal     |
 | [Quark](https://www.curseforge.com/minecraft/mc-mods/quark)                                               | Internal     | -            | Internal     | Internal     | -            | -            | -            | 
 
+This chart is updated each time Raised is updated or when something is called to attention to do so!
+
 ***
 
 **Adding Compatibility**
