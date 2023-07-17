@@ -62,5 +62,3 @@ if (FabricLoader.getInstance().getObjectShare().get("raised:hud") instanceof Int
 ```
 
 Use `raised:hud` for the bulk of the HUD and `raised:chat` specifically for the chat! Of course, positive values indicate raised elements and negative lowered ones. Vanilla elements not affected by Raised are the boss bar, the scoreboard, titles, and other elements not directly related to the positioning of the hotbar.
-***
-> ********
