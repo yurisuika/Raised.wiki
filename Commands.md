@@ -1,4 +1,4 @@
-**Config**
+#### Config
 
 * `/raised config reload`
 
@@ -10,7 +10,7 @@
 
 ***
 
-**Query**
+#### Query
 
 * `/raised query hud`
 
@@ -22,7 +22,7 @@
 
 ***
 
-**Set**
+#### Set
 
 * `/raised set hud <value>`
 
