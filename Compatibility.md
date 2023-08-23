@@ -33,6 +33,7 @@ Known incompatible mods that place their HUD elements via mixins. These cannot b
 | [Inventorio](https://www.curseforge.com/minecraft/mc-mods/inventorio)                                     | YES++        | YES++        | YES++        | YES++        | YES++        | YES++        | YES++        | -            |
 | [Inventory Profiles Next](https://www.curseforge.com/minecraft/mc-mods/inventoryprofilesnext)             | YES++        | YES++        | YES++        | YES++        | YES++        | YES++        | YES++        | -            |
 | [microDurability](https://www.curseforge.com/minecraft/mc-mods/microdurability)                           | YES+         | YES+         | YES+         | YES+         | YES+         | -            | -            | -            |
+| [Simple Armor Hud](https://www.curseforge.com/minecraft/mc-mods/simple-armor-hud)                         | -            | NO           | NO           | NO           | NO           | NO           | NO           | -            |
 
 
 #### Forge
