@@ -12,23 +12,23 @@ As Raised moves around the HUD elements, other mods may or may not move their HU
 
 #### Fabric
 
-| Mod                                                                                                       | 1.16.5       | 1.17.1       | 1.18.2       | 1.19.2       | 1.19.3       | 1.19.4       | 1.20.1       |
-| --------------------------------------------------------------------------------------------------------- |:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
-| [Appleskin](https://www.curseforge.com/minecraft/mc-mods/appleskin)                                       | Internal     | Internal     | Internal     | Internal     | Internal     | Internal     | Internal     |
-| [Armor Chroma](https://www.curseforge.com/minecraft/mc-mods/armor-chroma-for-fabric)                      | Internal     | Internal     | Internal     | Internal     | Internal     | Internal     | Internal     |
-| [Arrows Info](https://www.curseforge.com/minecraft/mc-mods/arrows-info)                                   | External     | External     | External     | External     | External     | External     | External     |
-| [AutoHud](https://www.curseforge.com/minecraft/mc-mods/auto-hud)                                          | -            | -            | Compatible   | Compatible   | Compatible   | Compatible   | Compatible   |
-| [BackSlot](https://www.curseforge.com/minecraft/mc-mods/backslot)                                         | Incompatible | Incompatible | Incompatible | Incompatible | Incompatible | Incompatible | Incompatible |
-| [BerdinskiyBear's Armor HUD](https://www.curseforge.com/minecraft/mc-mods/berdinskiybears-armor-hud)      | Compatible   | Compatible   | Compatible   | Compatible   | Compatible   | Compatible   | -            |
-| [Botania](https://www.curseforge.com/minecraft/mc-mods/botania-fabric)                                    | -            | Internal     | Internal     | Internal     | -            | -            | -            |
-| [Colorful Hearts](https://curseforge.com/minecraft/mc-mods/colorful-hearts)                               | -            | -            | -            | -            | Compatible   | Compatible   | Compatible   |
-| [Create](https://www.curseforge.com/minecraft/mc-mods/create-fabric)                                      | -            | -            | Internal     | Internal     | -            | -            | -            |
-| [Detail Armor Bar](https://www.curseforge.com/minecraft/mc-mods/detail-armor-bar)                         | Internal     | Internal     | Internal     | Internal     | Internal     | Internal     | Internal     |
-| [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight-fabric)                   | External     | External     | External     | External     | External     | External     | External     |
-| [Health Overlay](https://www.curseforge.com/minecraft/mc-mods/health-overlay-fabric)                      | Internal     | Internal     | Internal     | Internal     | Internal     | -            | -            |
-| [Inventorio](https://www.curseforge.com/minecraft/mc-mods/inventorio)                                     | Internal     | Internal     | Internal     | Internal     | Internal     | Internal     | Internal     |
-| [Inventory Profiles Next](https://www.curseforge.com/minecraft/mc-mods/inventoryprofilesnext)             | Internal     | Internal     | Internal     | Internal     | Internal     | Internal     | Internal     |
-| [microDurability](https://www.curseforge.com/minecraft/mc-mods/microdurability)                           | External     | External     | External     | External     | External     | -            | -            |
+| Mod                                                                                                       | 1.16.5       | 1.17.1       | 1.18.2       | 1.19.2       | 1.19.3       | 1.19.4       | 1.20.1       | 1.20.2       |
+| --------------------------------------------------------------------------------------------------------- |:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
+| [Appleskin](https://www.curseforge.com/minecraft/mc-mods/appleskin)                                       | Internal     | Internal     | Internal     | Internal     | Internal     | Internal     | Internal     | -            |
+| [Armor Chroma](https://www.curseforge.com/minecraft/mc-mods/armor-chroma-for-fabric)                      | Internal     | Internal     | Internal     | Internal     | Internal     | Internal     | Internal     | -            |
+| [Arrows Info](https://www.curseforge.com/minecraft/mc-mods/arrows-info)                                   | External     | External     | External     | External     | External     | External     | External     | -            |
+| [AutoHud](https://www.curseforge.com/minecraft/mc-mods/auto-hud)                                          | -            | -            | Compatible   | Compatible   | Compatible   | Compatible   | Compatible   | -            |
+| [BackSlot](https://www.curseforge.com/minecraft/mc-mods/backslot)                                         | Incompatible | Incompatible | Incompatible | Incompatible | Incompatible | Incompatible | Incompatible | -            |
+| [BerdinskiyBear's Armor HUD](https://www.curseforge.com/minecraft/mc-mods/berdinskiybears-armor-hud)      | Compatible   | Compatible   | Compatible   | Compatible   | Compatible   | Compatible   | -            | -            |
+| [Botania](https://www.curseforge.com/minecraft/mc-mods/botania-fabric)                                    | -            | Internal     | Internal     | Internal     | -            | -            | -            | -            |
+| [Colorful Hearts](https://curseforge.com/minecraft/mc-mods/colorful-hearts)                               | -            | -            | -            | -            | Compatible   | Compatible   | Compatible   | -            |
+| [Create](https://www.curseforge.com/minecraft/mc-mods/create-fabric)                                      | -            | -            | Internal     | Internal     | -            | -            | -            | -            |
+| [Detail Armor Bar](https://www.curseforge.com/minecraft/mc-mods/detail-armor-bar)                         | Internal     | Internal     | Internal     | Internal     | Internal     | Internal     | Internal     | -            |
+| [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight-fabric)                   | External     | External     | External     | External     | External     | External     | External     | -            |
+| [Health Overlay](https://www.curseforge.com/minecraft/mc-mods/health-overlay-fabric)                      | Internal     | Internal     | Internal     | Internal     | Internal     | -            | -            | -            |
+| [Inventorio](https://www.curseforge.com/minecraft/mc-mods/inventorio)                                     | Internal     | Internal     | Internal     | Internal     | Internal     | Internal     | Internal     | -            |
+| [Inventory Profiles Next](https://www.curseforge.com/minecraft/mc-mods/inventoryprofilesnext)             | Internal     | Internal     | Internal     | Internal     | Internal     | Internal     | Internal     | -            |
+| [microDurability](https://www.curseforge.com/minecraft/mc-mods/microdurability)                           | External     | External     | External     | External     | External     | -            | -            | -            |
 
 
 #### Forge
