@@ -1,3 +1,7 @@
+### Commands
+
+These are Raised's commands and what they control.
+
 #### Config
 
 * `/raised config reload`
@@ -8,8 +12,6 @@
 
   * Resets the config to its default values.
 
-***
-
 #### Query
 
 * `/raised query hud`
@@ -19,8 +21,6 @@
 * `/raised query chat`
 
   * Queries the position of the chat.
-
-***
 
 #### Set
 
