@@ -1,4 +1,4 @@
-**Known Mod Compatibility**
+### Known Mod Compatibility
 
 As Raised moves around the HUD elements, other mods may or may not move their HUD elements with it! Some have support explicitly added by Raised, some support Raised (or naturally work with it), and others sadly conflict with Raised as they are. Check out this list to find out!
 
@@ -51,7 +51,7 @@ This chart is updated each time Raised is updated or when something is called to
 
 ***
 
-**Adding Compatibility**
+### Adding Compatibility
 
 To get the values for the HUD and Chat offset on Fabric, you can use ObjectShare!
 
