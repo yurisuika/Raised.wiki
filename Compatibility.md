@@ -50,6 +50,7 @@ Known incompatible mods that place their HUD elements via mixins. These cannot b
 | [Inventorio](https://www.curseforge.com/minecraft/mc-mods/inventorio-forge)                               | YES++        | YES++        | YES++        | YES++        | YES++        | YES++        | YES++        |
 | [Inventory Profiles Next](https://www.curseforge.com/minecraft/mc-mods/inventoryprofilesnext)             | YES++        | YES++        | YES++        | YES++        | YES++        | YES++        | YES++        |
 | [LevelHearts](https://www.curseforge.com/minecraft/mc-mods/levelhearts)                                   | YES++        | YES++        | YES++        | YES++        | -            | YES++        | YES++        |
+| [Tough As Nails](https://www.curseforge.com/minecraft/mc-mods/tough-as-nails)                             | -            | YES++        | YES++        | YES++        | YES++        | YES++        | YES++        | 
 | [Quark](https://www.curseforge.com/minecraft/mc-mods/quark)                                               | YES++        | -            | YES++        | YES++        | -            | -            | -            | 
 
 This chart is updated each time Raised is updated or when something is called to attention to do so!
