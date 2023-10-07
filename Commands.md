@@ -12,26 +12,36 @@ These are Raised's commands and what they control.
 
   * Resets the config to its default values.
 
-#### Query
+#### Value
 
-* `/raised query hud`
+* `/raised value hud <value>`
 
-  * Queries the position of the HUD.
-
-* `/raised query chat`
-
-  * Queries the position of the chat.
-
-#### Set
-
-* `/raised set hud <value>`
-
-  * Sets the position of the HUD.
+  * Queries or sets the position of the HUD.
 
     * **value** : An integer value of the distance the HUD is raised.
 
-* `/raised set chat <value>`
+* `/raised value chat <value>`
 
-  * Sets the position of the chat.
+  * Queries or sets the position of the chat.
 
     * **value** : An integer value of the distance the chat is raised.
+
+#### Toggle
+
+* `/raised toggle share <value>`
+
+  * Queries or sets the toggle for Fabric Object Share support.
+
+    * **value** : A boolean value.
+
+* `/raised toggle support <value>`
+
+  * Queries or sets the toggle for the extended mod support.
+
+    * **value** : A boolean value.
+
+* `/raised toggle sync <value>`
+
+  * Queries or sets the toggle for syncing HUD and chat position.
+
+    * **value** : A boolean value.
