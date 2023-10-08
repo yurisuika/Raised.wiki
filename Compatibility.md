@@ -15,7 +15,7 @@ On Forge, HUD elements are already encapsulated and the vanilla methods do nothi
 * **Arrows Info** works on all versions. It no longer needs Fabric Object Share support, so please turn that off.
 * **BackSlot** works on at least Fabric 1.20+. Other versions not tested.
 * **Botania** works on all Forge versions. It does not work on Fabric.
-* **Colorful Hearts** works on some versions.
+* **Colorful Hearts** works on all Fabric versions. It does not work on Forge.
 * **Create** works on some versions. It also renders twice on some versions.
 * **Detail Armor Bar** works on all versions.
 * **Farmer's Delight** works on all versions. It no longer needs Fabric Object Share support, so please turn that off.
