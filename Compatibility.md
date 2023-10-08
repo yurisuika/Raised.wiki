@@ -20,7 +20,7 @@ On Forge, HUD elements are already encapsulated and the vanilla methods do nothi
 * **Detail Armor Bar** works on all versions.
 * **Farmer's Delight** works on all versions. It no longer needs Fabric Object Share support, so please turn that off.
 * **Health Overlay** works on all versions.
-* **Inventorio** works on 1.16.5 and 1.20+. Versions in-between all have various issues. For some reason it is tied to the chat on Forge.
+* **Inventorio** works on all Fabric versions and on Forge versions 1.16.5 and 1.20+. Forge versions in-between all have various issues. For some reason it is tied to the chat on Forge.
 * **Inventory Profiles Next** works on all versions except 1.17 and 1.19.3.
 * **LevelHearts** works on all versions.
 * **microDurability** works on versions using Fabric Object Share.
