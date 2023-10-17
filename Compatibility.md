@@ -10,12 +10,15 @@ On Forge, HUD elements are already encapsulated and the vanilla methods do nothi
 
 ### Known Mod Compatibility
 
+Some mods work only on their Fabric or Forge versions or only on certain game versions because they are written differently. Here are known example!
+
 #### Working Fine
 * **Appleskin**
 * **Armor Chroma**
 * **Arrows Info**
 * **BackSlot**
 * **Better Statistics Screen**
+* **Create** (Forge)
 * **Detail Armor Bar**
 * **FancyMenu**
 * **Farmer's Delight**
@@ -29,9 +32,18 @@ On Forge, HUD elements are already encapsulated and the vanilla methods do nothi
 #### Working On Some Versions
 * **Botania** (Forge)
 * **Colorful Hearts** (Fabric)
-* **Create** (Fabric)
 * **Inventorio** (Forge 1.16/1.20+)
 * **Inventory Profiles Next** (Fabric/Forge 1.16/1.18-1.19.2/1.20+)
+
+#### Partially Working
+* **Create** (Fabric)
+* **Quark**
+
+#### Not Working At All
+* **Botania** (Fabric)
+* **Colorful Hearts** (Forge)
+
+Some mods need some config options changed in order to work properly. Please note that you may find some mods that conflict with these requirements.
 
 #### Require Extended Mod Support On
 * **Appleskin** (Forge 1.17-1.18)
@@ -52,10 +64,6 @@ On Forge, HUD elements are already encapsulated and the vanilla methods do nothi
 #### Require Fabric Object Share Support Off
 * **Arrows Info** (Fabric)
 * **Farmer's Delight** (Fabric)
-
-#### Not Working At All
-* **Botania** (Fabric)
-* **Colorful Hearts** (Forge)
 
 ***
 
