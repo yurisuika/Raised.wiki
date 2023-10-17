@@ -42,6 +42,12 @@ On Forge, HUD elements are already encapsulated and the vanilla methods do nothi
 
 ***
 
+### Toggling Mod Support
+
+Extended mod support and Fabric Object Share support may be toggled via the config or by command. Please see either section regarding those.
+
+***
+
 ### Adding Compatibility
 
 If your mod is not being raised despite all of that, you can get the values for the HUD and Chat offset on Fabric with Object Share!
