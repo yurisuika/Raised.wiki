@@ -13,34 +13,49 @@ On Forge, HUD elements are already encapsulated and the vanilla methods do nothi
 #### Working Fine
 * **Appleskin**
 * **Armor Chroma**
+* **Arrows Info**
 * **BackSlot**
+* **Better Statistics Screen**
 * **Detail Armor Bar**
+* **FancyMenu**
+* **Farmer's Delight**
 * **Health Overlay**
+* **Iris**
 * **LevelHearts**
+* **microDurability**
+* **Simple Armor Hud**
 * **Tough As Nails**
 
 #### Working On Some Versions
-* **Botania** works on all Forge versions. It does not work on Fabric.
-* **Colorful Hearts** works on all Fabric versions. On Forge it does not work.
-* **Create** works on some versions. It also renders HUD multiple times on some versions (probably unearthed bug).
-* **Inventorio** works on Forge versions 1.16.5 and 1.20+. Forge versions in-between all have various issues such as repeated rendering. For some reason it is tied to the chat on Forge.
-* **Inventory Profiles Next** works on all versions except 1.17.1 and 1.19.3.
+* **Botania** (Forge)
+* **Colorful Hearts** (Fabric)
+* **Create** (Fabric)
+* **Inventorio** (Forge 1.16/1.20+)
+* **Inventory Profiles Next** (Fabric/Forge 1.16/1.18-1.19.2/1.20+)
 
 #### Require Extended Mod Support On
-* **Inventorio** on Fabric.
-* **Simple Armor Hud**
+* **Appleskin** (Forge 1.17-1.18)
+* **Botania** (Forge)
+* **Create** (Forge 1.17+)
+* **Inventorio** (Fabric) (Forge 1.17-1.19)
+* **Simple Armor Hud** (Fabric)
+* **Tough As Nails** (Forge)
 
 #### Require Extended Mod Support Off
-* **Better Statistics Screen** on Fabric, not tested Forge.
-* **FancyMenu** on Fabric, not tested Forge.
-* **Iris** on Fabric, not tested Forge.
+* **Better Statistics Screen** (Fabric)
+* **FancyMenu** (Fabric)
+* **Iris** (Fabric)
 
 #### Require Fabric Object Share Support On
-* **microDurability**
+* **microDurability** (Fabric)
 
 #### Require Fabric Object Share Support Off
-* **Arrows Info**
-* **Farmer's Delight**
+* **Arrows Info** (Fabric)
+* **Farmer's Delight** (Fabric)
+
+#### Not Working At All
+* **Botania** (Fabric)
+* **Colorful Hearts** (Forge)
 
 ***
 
