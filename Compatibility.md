@@ -42,6 +42,7 @@ Some mods work only on their Fabric or Forge versions or only on certain game ve
 #### Not Working At All
 * **Botania** (Fabric)
 * **Colorful Hearts** (Forge)
+* **Item Borders**
 
 Some mods need some config options changed in order to work properly. You may change these options from the JSON config or via in-game commands. Please note that you may find some mods that conflict with these requirements:
 
