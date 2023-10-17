@@ -10,22 +10,35 @@ On Forge, HUD elements are already encapsulated and the vanilla methods do nothi
 
 ### Known Mod Compatibility
 
-* **Appleskin** works on all versions.
-* **Armor Chroma** works on all versions.
-* **Arrows Info** works on all versions. It no longer needs Fabric Object Share support, so please turn that off.
+#### Working Fine
+* **Appleskin**
+* **Armor Chroma**
 * **BackSlot** works on at least Fabric 1.20+. Other versions not tested.
+* **Detail Armor Bar**
+* **Health Overlay** works on all versions.
+* **LevelHearts**
+* **Simple Armor Hud**
+* **Tough As Nails**
+
+#### Working On Some Versions
 * **Botania** works on all Forge versions. It does not work on Fabric.
 * **Colorful Hearts** works on all Fabric versions. On Forge it does not work.
-* **Create** works on some versions. It also renders twice on some versions.
-* **Detail Armor Bar** works on all versions.
-* **Farmer's Delight** works on all versions. It no longer needs Fabric Object Share support, so please turn that off.
-* **Health Overlay** works on all versions.
-* **Inventorio** works on all Fabric versions and on Forge versions 1.16.5 and 1.20+. Forge versions in-between all have various issues. For some reason it is tied to the chat on Forge.
+* **Create** works on some versions. It also renders HUD multiple times on some versions (probably unearthed bug).
+* **Inventorio** works on all Fabric versions and on Forge versions 1.16.5 and 1.20+. Forge versions in-between all have various issues such as repeated rendering. For some reason it is tied to the chat on Forge.
 * **Inventory Profiles Next** works on all versions except 1.17 and 1.19.3.
-* **LevelHearts** works on all versions.
-* **microDurability** works on versions using Fabric Object Share.
-* **Simple Armor Hud** works on all versions.
-* **Tough As Nails** works on all versions.
+
+#### Require Extended Mod Support False
+
+* **Better Statistics Screen** on Fabric, not tested Forge.
+* **FancyMenu** on Fabric, not tested Forge.
+* **Iris** on Fabric, not tested Forge.
+
+#### Require Fabric Object Share Support False
+* **Arrows Info**
+* **Farmer's Delight**
+
+#### Require Fabric Object Share Support On
+* **microDurability**
 
 ***
 
