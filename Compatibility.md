@@ -13,9 +13,9 @@ On Forge, HUD elements are already encapsulated and the vanilla methods do nothi
 #### Working Fine
 * **Appleskin**
 * **Armor Chroma**
-* **BackSlot** works on at least Fabric 1.20+. Other versions not tested.
+* **BackSlot**
 * **Detail Armor Bar**
-* **Health Overlay** works on all versions.
+* **Health Overlay**
 * **LevelHearts**
 * **Simple Armor Hud**
 * **Tough As Nails**
