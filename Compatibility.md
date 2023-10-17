@@ -10,7 +10,7 @@ On Forge, HUD elements are already encapsulated and the vanilla methods do nothi
 
 ### Known Mod Compatibility
 
-Some mods work only on their Fabric or Forge versions or only on certain game versions because they are written differently. Here are known example!
+Some mods work only on their Fabric or Forge versions or only on certain game versions because they are written differently. Older (or newer) versions of mods may work differently than the versions that were tested. Here is a list of all known compatibilities:
 
 #### Working Fine
 * **Appleskin**
@@ -43,7 +43,7 @@ Some mods work only on their Fabric or Forge versions or only on certain game ve
 * **Botania** (Fabric)
 * **Colorful Hearts** (Forge)
 
-Some mods need some config options changed in order to work properly. Please note that you may find some mods that conflict with these requirements.
+Some mods need some config options changed in order to work properly. You may change these options from the JSON config or via in-game commands. Please note that you may find some mods that conflict with these requirements:
 
 #### Require Extended Mod Support On
 * **Appleskin** (Forge 1.17-1.18)
