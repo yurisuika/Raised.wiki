@@ -17,34 +17,30 @@ On Forge, HUD elements are already encapsulated and the vanilla methods do nothi
 * **Detail Armor Bar**
 * **Health Overlay**
 * **LevelHearts**
-* **Simple Armor Hud**
 * **Tough As Nails**
 
 #### Working On Some Versions
 * **Botania** works on all Forge versions. It does not work on Fabric.
 * **Colorful Hearts** works on all Fabric versions. On Forge it does not work.
 * **Create** works on some versions. It also renders HUD multiple times on some versions (probably unearthed bug).
-* **Inventorio** works on all Fabric versions and on Forge versions 1.16.5 and 1.20+. Forge versions in-between all have various issues such as repeated rendering. For some reason it is tied to the chat on Forge.
-* **Inventory Profiles Next** works on all versions except 1.17 and 1.19.3.
+* **Inventorio** works on Forge versions 1.16.5 and 1.20+. Forge versions in-between all have various issues such as repeated rendering. For some reason it is tied to the chat on Forge.
+* **Inventory Profiles Next** works on all versions except 1.17.1 and 1.19.3.
 
-#### Require Extended Mod Support False
+#### Require Extended Mod Support On
+* **Inventorio** on Fabric.
+* **Simple Armor Hud**
 
+#### Require Extended Mod Support Off
 * **Better Statistics Screen** on Fabric, not tested Forge.
 * **FancyMenu** on Fabric, not tested Forge.
 * **Iris** on Fabric, not tested Forge.
 
-#### Require Fabric Object Share Support False
-* **Arrows Info**
-* **Farmer's Delight**
-
 #### Require Fabric Object Share Support On
 * **microDurability**
 
-***
-
-### Toggling Mod Support
-
-Extended mod support and Fabric Object Share support may be toggled via the config or by command. Please see either section regarding those.
+#### Require Fabric Object Share Support Off
+* **Arrows Info**
+* **Farmer's Delight**
 
 ***
 
