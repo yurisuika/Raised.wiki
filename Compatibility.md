@@ -29,11 +29,12 @@ Some mods work only on their Fabric or Forge versions or only on certain game ve
 #### Working On Some Versions
 * **Botania** (Forge)
 * **Colorful Hearts** (Fabric)
-* **Inventorio** (Forge 1.16/1.20+)
+* **Inventorio** (Fabric 1.20+)(Forge 1.16/1.20+)
 * **Inventory Profiles Next** (Fabric/Forge 1.16/1.18-1.19.2/1.20+)
 
 #### Partially Working
 * **Create** (Fabric)
+* **Inventorio (Fabric 1.16-1.19)
 * **Quark**
 
 #### Not Working At All
