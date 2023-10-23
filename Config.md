@@ -12,7 +12,7 @@ The position of the chat vertically. Default is _0_. You may wish to set this to
 
 #### Toggle > Share
 
-Fabric Object Share support. Default is _true_.
+Fabric mod support. Default is _true_.
 
 #### Toggle > Support
 
