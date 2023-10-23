@@ -17,13 +17,10 @@ Some mods work only on their Fabric or Forge versions or only on certain game ve
 * **Armor Chroma**
 * **Arrows Info**
 * **BackSlot**
-* **Better Statistics Screen**
 * **Create** (Forge)
 * **Detail Armor Bar**
-* **FancyMenu**
 * **Farmer's Delight**
 * **Health Overlay**
-* **Iris**
 * **LevelHearts**
 * **microDurability**
 * **Simple Armor Hud**
@@ -44,6 +41,12 @@ Some mods work only on their Fabric or Forge versions or only on certain game ve
 * **Colorful Hearts** (Forge)
 * **Item Borders**
 
+#### Not Wanted To Work
+* **Better Statistics Screen**
+* **FancyMenu**
+* **Iris**
+* **Pickup Notifications**
+
 Some mods need some config options changed in order to work properly. You may change these options from the JSON config or via in-game commands. Please note that you may find some mods that conflict with these requirements:
 
 #### Require Extended Mod Support On
@@ -58,6 +61,7 @@ Some mods need some config options changed in order to work properly. You may ch
 * **Better Statistics Screen** (Fabric)
 * **FancyMenu** (Fabric)
 * **Iris** (Fabric)
+* **Pickup Notifications** (Fabric)
 
 #### Require Fabric Object Share Support On
 * **microDurability** (Fabric)
