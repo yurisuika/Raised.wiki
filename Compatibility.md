@@ -28,7 +28,7 @@ Some mods work only on their Fabric or Forge versions or only on certain game ve
 
 #### Working On Some Versions
 * **Botania** (Forge)
-* **Colorful Hearts** (Fabric)
+* **Colorful Hearts** (Fabric)(Forge 1.20.2+)
 * **Inventorio** (Fabric 1.20+)(Forge 1.16/1.20+)
 * **Inventory Profiles Next** (Fabric/Forge 1.16/1.18-1.19.2/1.20+)
 
@@ -39,7 +39,7 @@ Some mods work only on their Fabric or Forge versions or only on certain game ve
 
 #### Not Working At All
 * **Botania** (Fabric)
-* **Colorful Hearts** (Forge)
+* **Colorful Hearts** (Forge 1.20.1-)
 * **Item Borders**
 
 #### Not Wanted To Work
