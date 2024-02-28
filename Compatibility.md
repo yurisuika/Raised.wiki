@@ -23,6 +23,7 @@ Some mods work only on their Fabric or Forge versions or only on certain game ve
 * **Health Overlay**
 * **LevelHearts**
 * **microDurability**
+* **ParaCool!**
 * **Simple Armor Hud**
 * **Tough As Nails**
 
@@ -42,7 +43,7 @@ Some mods work only on their Fabric or Forge versions or only on certain game ve
 * **Colorful Hearts** (Forge 1.20.1-)
 * **Item Borders**
 
-#### Not Wanted To Work
+#### Not Desired To Work
 * **Better Statistics Screen**
 * **FancyMenu**
 * **Iris**
