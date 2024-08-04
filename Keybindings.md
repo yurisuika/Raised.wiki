@@ -4,6 +4,6 @@ These are Raised's keybindings and what they control.
 
 #### Screen
 
-* `Keypad 0`
+* `Tilde/Grave Accent`
 
   * Opens Raised's options screen.
