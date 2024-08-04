@@ -2,25 +2,25 @@
 
 These are Raised's config options and what they control.
 
-#### Value > HUD
+#### Layers > <Element> > X
 
-The position of the HUD vertically. Vanilla position is _0_, but Raised's default is _2_.
+The integer amount the element is translated horizontally. Default is _0_, except for the hotbar, which is _2_.
 
-#### Value > Chat
+#### Layers > <Element> > Y
 
-The position of the chat vertically. Default is _0_. You may wish to set this to the same value as the HUD.
+The integer amount the element is translated vertically. Default is _0_.
 
-#### Toggle > Share
+#### Layers > <Element> > Position
 
-Fabric mod support. Default is _true_.
+The position the element is translated from. Choices are `TOP`, `TOP_LEFT`, `TOP_RIGHT`, `LEFT`, `RIGHT`, `BOTTOM`, `BOTTOM_LEFT`, `BOTTOM_RIGHT`. Default depends on the element.
 
-#### Toggle > Support
+#### Layers > <Element> > Sync
 
-Extended mod support. Default is _true_.
+The synced element. Choices are `HOTBAR`, `CHAT`, `BOSSBAR`, `SIDEBAR`, `EFFECTS`, `PLAYERS`, `TOASTS`, `OTHER`, `NONE`. Default is _NONE_.
 
-#### Toggle > Sync
+#### Resources > Texture
 
-HUD/chat sync. Default is _false_.
+The texture fix method. Choices are `AUTO`, `REPLACE`, `PATCH`, `NONE`. Default is `AUTO`.
 
 ***
 
@@ -30,14 +30,58 @@ Here is an example of the default config.
 
 ```json
 {
-  "value": {
-    "hud": 2,
-    "chat": 0
+  "layers": {
+    "hotbar": {
+      "x": 0,
+      "y": 2,
+      "position": "BOTTOM",
+      "sync": "NONE"
+    },
+    "chat": {
+      "x": 0,
+      "y": 0,
+      "position": "BOTTOM",
+      "sync": "NONE"
+    },
+    "bossbar": {
+      "x": 0,
+      "y": 0,
+      "position": "TOP",
+      "sync": "NONE"
+    },
+    "sidebar": {
+      "x": 0,
+      "y": 0,
+      "position": "RIGHT",
+      "sync": "NONE"
+    },
+    "effects": {
+      "x": 0,
+      "y": 0,
+      "position": "TOP_RIGHT",
+      "sync": "NONE"
+    },
+    "players": {
+      "x": 0,
+      "y": 0,
+      "position": "TOP",
+      "sync": "NONE"
+    },
+    "toasts": {
+      "x": 0,
+      "y": 0,
+      "position": "TOP_RIGHT",
+      "sync": "NONE"
+    },
+    "other": {
+      "x": 0,
+      "y": 0,
+      "position": "BOTTOM",
+      "sync": "NONE"
+    }
   },
-  "toggle": {
-    "share": true,
-    "support": true,
-    "sync": false
+  "resources": {
+    "texture": "AUTO"
   }
 }
 ```
