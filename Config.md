@@ -18,7 +18,7 @@ The position the element is translated from. Choices are `TOP`, `TOP_LEFT`, `TOP
 
 The synced element. Choices are `HOTBAR`, `CHAT`, `BOSSBAR`, `SIDEBAR`, `EFFECTS`, `PLAYERS`, `TOASTS`, `OTHER`, `NONE`. Default is _NONE_.
 
-#### Resources > Texture
+#### Resources > Texture (1.20.2+)
 
 The texture fix method. Choices are `AUTO`, `REPLACE`, `PATCH`, `NONE`. Default is `AUTO`.
 
