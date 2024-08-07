@@ -46,7 +46,7 @@ These are Raised's commands and what they control.
 
     * **value** : The synced element: `hotbar`, `chat`, `bossbar`, `sidebar`, `effects`, `players`, `toasts`, `other`, `none`
 
-#### Resources
+#### Resources (1.20.2+)
 
 * `/raised resources texture [<value>]`
 
