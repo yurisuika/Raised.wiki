@@ -2,27 +2,27 @@
 
 These are Raised's config options. Layers that have been registered by a mod (or in some cases automatically by Raised) are added to the `layers` section.
 
-#### Layers > <Layer> > Displacement > X
+#### Displacement (X)
 
 The integer amount of displacement that the layer is translated on the x-axis. Default is _0_ (`minecraft:hotbar` is _2_).
 
-#### Layers > <Layer> > Displacement > Y
+#### Displacement (Y)
 
 The integer amount of displacement that the layer is translated on the y-axis. Default is _0_.
 
-#### Layers > <Layer> > Direction > X
+#### Direction (X)
 
 The direction that the layer is translated on the x-axis. Choices are `LEFT`, `NONE`, and `RIGHT`. Default depends on the layer.
 
-#### Layers > <Layer> > Direction > Y
+#### Direction (Y)
 
 The direction that the layer is translated on the y-axis. Choices are `UP`, `NONE`, and `DOWN`. Default depends on the layer.
 
-#### Layers > <Layer> > Sync
+#### Sync
 
 The string of the synced layer. Choices are generated from the registered layers. Default is set to itself.
 
-#### Resource > Texture (1.20.2+)
+#### Texture (1.20.2+)
 
 The texture fix method. Choices are `AUTO`, `REPLACE`, `PATCH`, `NONE`. Default is `AUTO`.
 
