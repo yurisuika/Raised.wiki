@@ -1,6 +1,6 @@
 ### Commands
 
-These are Raised's commands and what they control.
+These are Raised's commands. All modify the configuration, which may be more easily modified via the config screen.
 
 #### Config
 
@@ -14,41 +14,49 @@ These are Raised's commands and what they control.
 
 #### Layers
 
-* `/raised layers <element> x [<value>]`
+* `/raised layer <layer> displacement x [<value>]`
 
   * Queries or sets the translation of the chosen element on the x-axis.
 
-      * **element** : The chosen element: `hotbar`, `chat`, `bossbar`, `sidebar`, `effects`, `players`, `toasts`, `other`
+    * **layer** : The chosen layer.
 
-    * **value** : An integer value of the distance the element is moved on the x-axis.
+    * **value** : An integer value of the displacement of the layer on the x-axis.
 
-* `/raised layers <element> y [<value>]`
+* `/raised layer <layer> displacement y [<value>]`
 
   * Queries or sets the translation of the chosen element on the y-axis.
 
-    * **element** : The chosen element: `hotbar`, `chat`, `bossbar`, `sidebar`, `effects`, `players`, `toasts`, `other`
+    * **layer** : The chosen layer.
 
-    * **value** : An integer value of the distance the element is moved on the y-axis.
+    * **value** : An integer value of the displacement of the layer on the y-axis.
 
-* `/raised layers <element> position [<value>]`
+* `/raised layer <layer> direction x [<value>]`
 
-  * Queries or sets the position of the HUD.
+  * Queries or sets the translation of the chosen element on the x-axis.
 
-    * **element** : The chosen element: `hotbar`, `chat`, `bossbar`, `sidebar`, `effects`, `players`, `toasts`, `other`
+    * **layer** : The chosen layer.
 
-    * **value** : The position of the element: `top`, `top-left`, `top-right`, `left`, `right`, `bottom`, `bottom-left`, `bottom-right`
+    * **value** : An integer value of the direction of the layer on the x-axis.
 
-* `/raised layers <element> sync [<value>]`
+* `/raised layer <layer> direction y [<value>]`
 
-  * Queries or sets the synced element for the chosen element.
+  * Queries or sets the translation of the chosen element on the y-axis.
 
-    * **element** : The chosen element: `hotbar`, `chat`, `bossbar`, `sidebar`, `effects`, `players`, `toasts`, `other`
+    * **layer** : The chosen layer.
 
-    * **value** : The synced element: `hotbar`, `chat`, `bossbar`, `sidebar`, `effects`, `players`, `toasts`, `other`, `none`
+    * **value** : An integer value of the direction of the layer on the y-axis.
+
+* `/raised layer <layer> sync [<value>]`
+
+  * Queries or sets the synced layer for the chosen layer.
+
+    * **layer** : The chosen layer.
+
+    * **value** : The synced layer.
 
 #### Resources (1.20.2+)
 
-* `/raised resources texture [<value>]`
+* `/raised resource texture [<value>]`
 
   * Queries or sets the hotbar selector texture fix method.
 
