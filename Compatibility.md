@@ -27,3 +27,41 @@ Though Raised's API, a mod may get the x-axis and y-axis offsets for any layer u
 While you may simply use a vanilla layer to control your own overlay's movement, it is recommended to register your layer via `register(name)`. This allows a user to individually control your overlay's movement. The register method is limited to creating a default configuration in the API for now, but you may create a layer configuration at your own risk (this is liable to change for possibly replacing the simple layer sync with a group system).
 
 You may optionally add a texture to identify your layer in the config screen. This is found under `raised:textures/gui/layer/<namespace>/<path>.png`. The namespace and path correspond to the ResourceLocation name of your layer.
+
+***
+
+### Mod Support Examples
+
+The best way to add support is to create a compatibility class to that you call when registering a layer and translating your overlay with. Conditionally call the methods using your mod loader's way of checking for a certain mod.
+```java
+if (FabricLoader.isModLoaded("raised")) {
+   Compatibility.register();
+}
+
+if (ModList.get().isLoaded("raised")) {
+   Compatibility.startTranslate();
+}
+```
+
+You can register your layer with either a string or ResourceLocation.
+```java
+RaisedApi.register("my_mod:my_layer");
+
+RaisedApi.register(ResourceLocation.fromNamespaceAndPath("my_mod", "my_layer"));
+```
+
+The simplest way to integrate Raised into your rendering is to wrap your render method in a push, translate, and a pop. Call the compatibility class's methods from the aforementioned conditional.
+
+```java
+matrix3x2fStack.pushMatrix();
+if (FabricLoader.isModLoaded("raised")) {
+   Compatibility.translate(matrix3x2fStack);
+}
+
+matrix3x2fStack.popMatrix();
+```
+
+In your compatibility class.
+```java
+matrix3x2fStack.translate(RaisedApi.getX("my_mod:my_layer"), RaisedApi.getY("my_mod:my_layer"));
+```
