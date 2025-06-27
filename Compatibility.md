@@ -72,3 +72,5 @@ public void translate(GuiGraphics guiGraphics) {
    guiGraphics.pose().translate(RaisedApi.getX("my_mod:my_layer"), RaisedApi.getY("my_mod:my_layer"));
 }
 ```
+
+It may be advisable to also wrap things in some null checks, although (I hope) that this format should last a good long time.
