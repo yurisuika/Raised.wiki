@@ -1,4 +1,4 @@
-### Why Does X Not Appear In The Layer List?
+### Why Does X Move Or Not?
 
 To be brief, some mods are moved along with vanilla elements. Those that are registered by Raised (either by the mod or automatically via the (Neo)Forge registry) will have a layer entry registered with Raised, and need to be individually configured. For deeper insight, continue reading below...
 
