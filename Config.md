@@ -4,11 +4,11 @@ These are Raised's config options. Layers that have been registered by a mod (or
 
 #### Displacement (X)
 
-The integer amount of displacement that the layer is translated on the x-axis. Default is _0_ (`minecraft:hotbar` is _2_).
+The integer amount of displacement that the layer is translated on the x-axis. Default is `0` (`minecraft:hotbar` is `2`).
 
 #### Displacement (Y)
 
-The integer amount of displacement that the layer is translated on the y-axis. Default is _0_.
+The integer amount of displacement that the layer is translated on the y-axis. Default is `0`.
 
 #### Direction (X)
 
