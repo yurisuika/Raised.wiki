@@ -12,7 +12,7 @@ These are Raised's commands. All modify the configuration, which may be more eas
 
   * Resets the config to its default values.
 
-#### Layers
+#### Layer
 
 * `/raised layer <layer> displacement x [<value>]`
 
