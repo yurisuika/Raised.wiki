@@ -59,7 +59,7 @@ The simplest way to integrate Raised into your rendering is to wrap your render 
 public void render(GuiGraphics guiGraphics) {
    guiGraphics.pose().pushMatrix();
    if (FabricLoader.isModLoaded("raised")) {
-      Compatibility.translate(guiGraphics.pose());
+      Compatibility.translate(guiGraphics);
    }
    ...
    guiGraphics.pose().popMatrix();
@@ -68,7 +68,7 @@ public void render(GuiGraphics guiGraphics) {
 
 In your compatibility class.
 ```java
-public void translate(Matrix3x2fStack matrix3x2fStack) {
-   matrix3x2fStack.translate(RaisedApi.getX("my_mod:my_layer"), RaisedApi.getY("my_mod:my_layer"));
+public void translate(GuiGraphics guiGraphics) {
+   guiGraphics.pose().translate(RaisedApi.getX("my_mod:my_layer"), RaisedApi.getY("my_mod:my_layer"));
 }
 ```
