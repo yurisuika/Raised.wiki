@@ -1,24 +1,28 @@
 ### Config Options
 
-These are Raised's config options and what they control.
+These are Raised's config options. Layers that have been registered by a mod (or in some cases automatically by Raised) are added to the `layers` section.
 
-#### Layers > <Element> > X
+#### Layers > <Layer> > Displacement > X
 
-The integer amount the element is translated horizontally. Default is _0_, except for the hotbar, which is _2_.
+The integer amount of displacement that the layer is translated on the x-axis. Default is _0_ (`minecraft:hotbar` is _2_).
 
-#### Layers > <Element> > Y
+#### Layers > <Layer> > Displacement > Y
 
-The integer amount the element is translated vertically. Default is _0_.
+The integer amount of displacement that the layer is translated on the y-axis. Default is _0_.
 
-#### Layers > <Element> > Position
+#### Layers > <Layer> > Direction > X
 
-The position the element is translated from. Choices are `TOP`, `TOP_LEFT`, `TOP_RIGHT`, `LEFT`, `RIGHT`, `BOTTOM`, `BOTTOM_LEFT`, `BOTTOM_RIGHT`. Default depends on the element.
+The direction that the layer is translated on the x-axis. Choices are `LEFT`, `NONE`, and `RIGHT`. Default depends on the layer.
 
-#### Layers > <Element> > Sync
+#### Layers > <Layer> > Direction > Y
 
-The synced element. Choices are `HOTBAR`, `CHAT`, `BOSSBAR`, `SIDEBAR`, `EFFECTS`, `PLAYERS`, `TOASTS`, `OTHER`, `NONE`. Default is _NONE_.
+The direction that the layer is translated on the y-axis. Choices are `UP`, `NONE`, and `DOWN`. Default depends on the layer.
 
-#### Resources > Texture (1.20.2+)
+#### Layers > <Layer> > Sync
+
+The string of the synced layer. Choices are generated from the registered layers. Default is set to itself.
+
+#### Resource > Texture (1.20.2+)
 
 The texture fix method. Choices are `AUTO`, `REPLACE`, `PATCH`, `NONE`. Default is `AUTO`.
 
@@ -31,56 +35,107 @@ Here is an example of the default config.
 ```json
 {
   "layers": {
-    "hotbar": {
-      "x": 0,
-      "y": 2,
-      "position": "BOTTOM",
-      "sync": "NONE"
+    "minecraft:bossbar": {
+      "displacement": {
+        "x": 0,
+        "y": 0
+      },
+      "direction": {
+        "x": "NONE",
+        "y": "DOWN"
+      },
+      "sync": "minecraft:bossbar"
     },
-    "chat": {
-      "x": 0,
-      "y": 0,
-      "position": "BOTTOM",
-      "sync": "NONE"
+    "minecraft:chat": {
+      "displacement": {
+        "x": 0,
+        "y": 0
+      },
+      "direction": {
+        "x": "NONE",
+        "y": "UP"
+      },
+      "sync": "minecraft:chat"
     },
-    "bossbar": {
-      "x": 0,
-      "y": 0,
-      "position": "TOP",
-      "sync": "NONE"
+    "minecraft:effects": {
+      "displacement": {
+        "x": 0,
+        "y": 0
+      },
+      "direction": {
+        "x": "LEFT",
+        "y": "DOWN"
+      },
+      "sync": "minecraft:effects"
     },
-    "sidebar": {
-      "x": 0,
-      "y": 0,
-      "position": "RIGHT",
-      "sync": "NONE"
+    "minecraft:hotbar": {
+      "displacement": {
+        "x": 24,
+        "y": 24
+      },
+      "direction": {
+        "x": "NONE",
+        "y": "UP"
+      },
+      "sync": "minecraft:hotbar"
     },
-    "effects": {
-      "x": 0,
-      "y": 0,
-      "position": "TOP_RIGHT",
-      "sync": "NONE"
+    "minecraft:other": {
+      "displacement": {
+        "x": 0,
+        "y": 0
+      },
+      "direction": {
+        "x": "NONE",
+        "y": "NONE"
+      },
+      "sync": "minecraft:other"
     },
-    "players": {
-      "x": 0,
-      "y": 0,
-      "position": "TOP",
-      "sync": "NONE"
+    "minecraft:players": {
+      "displacement": {
+        "x": 0,
+        "y": 0
+      },
+      "direction": {
+        "x": "NONE",
+        "y": "DOWN"
+      },
+      "sync": "minecraft:players"
     },
-    "toasts": {
-      "x": 0,
-      "y": 0,
-      "position": "TOP_RIGHT",
-      "sync": "NONE"
+    "minecraft:sidebar": {
+      "displacement": {
+        "x": 0,
+        "y": 0
+      },
+      "direction": {
+        "x": "LEFT",
+        "y": "NONE"
+      },
+      "sync": "minecraft:sidebar"
     },
-    "other": {
-      "x": 0,
-      "y": 0,
-      "position": "BOTTOM",
-      "sync": "NONE"
+    "minecraft:subtitles": {
+      "displacement": {
+        "x": 0,
+        "y": 0
+      },
+      "direction": {
+        "x": "LEFT",
+        "y": "UP"
+      },
+      "sync": "minecraft:subtitles"
+    },
+    "minecraft:toasts": {
+      "displacement": {
+        "x": 0,
+        "y": 0
+      },
+      "direction": {
+        "x": "LEFT",
+        "y": "DOWN"
+      },
+      "sync": "minecraft:toasts"
     }
   },
-  "resources": {
+  "resource": {
     "texture": "AUTO"
   }
 }
