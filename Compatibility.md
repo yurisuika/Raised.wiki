@@ -56,12 +56,14 @@ public void register() {
 The simplest way to integrate Raised into your rendering is to wrap your render method in a push, translate, and a pop. Call the compatibility class's methods from the aforementioned conditional.
 
 ```java
-matrix3x2fStack.pushMatrix();
-if (FabricLoader.isModLoaded("raised")) {
-   Compatibility.translate(matrix3x2fStack);
+public void render(GuiGraphics guiGraphics) {
+   guiGraphics.pose().pushMatrix();
+   if (FabricLoader.isModLoaded("raised")) {
+      Compatibility.translate(guiGraphics.pose());
+   }
+   ...
+   guiGraphics.pose().popMatrix();
 }
-
-matrix3x2fStack.popMatrix();
 ```
 
 In your compatibility class.
