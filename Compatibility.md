@@ -14,7 +14,7 @@ On Fabric, all vanilla layers are encapsulated in translations via mixins. Since
 
 On (Neo)Forge, Raised works in several ways. Most vanilla layers are translated through the respective (Neo)Forge GUI render event (RenderGameOverlayEvent/RenderGuiOverlayEvent/RenderGuiLayerEvent). As such, any mods that render their overlays on these events will also get translated with them. Raised adds listeners that push and translate on highest priority on the `Pre` event and pops on the lowest priorty on the `Post` event (or the `Pre` event if it is cancelled).
 
-Mods that register their overlays to (Neo)Forge's registry (OverlayRegistry/RegisterGuiOverlaysEvent/RegisterGuiLayersEvent) are automatically registered to Raised's layer registry. These are then translated on the GUI layer event, except as being registered layers, they have their own entries for the user to control.
+Mods that register their overlays to (Neo)Forge's registry (OverlayRegistry/RegisterGuiOverlaysEvent/RegisterGuiLayersEvent) are automatically registered to Raised's layer registry. These are then translated on the GUI layer event, except, as being registered layers, they have their own entries for the user to control.
 
 Please note that Forge has gutted its overlay events and registry since 1.20.5.
 
