@@ -73,4 +73,4 @@ public void translate(GuiGraphics guiGraphics) {
 }
 ```
 
-It may be advisable to also wrap things in some null checks, although (I hope) that this format should last a good long time.
+It may be advisable to also wrap things in some null checks, although (I hope that) this format should last a good long time.
