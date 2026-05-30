@@ -54,7 +54,7 @@ These are Raised's commands. All modify the configuration, which may be more eas
 
     * **value** : The synced layer.
 
-#### Resources (1.20.2+)
+#### Resource (1.20.2+)
 
 * `/raised resource texture [<value>]`
 
