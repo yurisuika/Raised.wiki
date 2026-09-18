@@ -1,142 +1,49 @@
 ### Config Options
 
-These are Raised's config options. Layers that have been registered by a mod (or in some cases automatically by Raised) are added to the `layers` section.
+Raised's config mainly consists of the groups that you configure. Each of these has options for the offsets of the group and the layers that the group contains. Each layer has its own anchor point to configure.
 
-#### Displacement (X)
+#### Offset (X)
 
-The integer amount of displacement that the layer is translated on the x-axis. Default is `0` (`minecraft:hotbar` is `2`).
+The integer amount of offset that the groups' layers are translated on the x-axis. Default for a new group is `0`.
 
-#### Displacement (Y)
+#### Offset (Y)
 
-The integer amount of displacement that the layer is translated on the y-axis. Default is `0`.
+The integer amount of offset that the group's layers are translated on the y-axis. Default for a new group is `0`.
 
-#### Direction (X)
+#### Anchor
 
-The direction that the layer is translated on the x-axis. Choices are `LEFT`, `NONE`, and `RIGHT`. Default depends on the layer.
+The anchor point of the layer that determines the direction it moves for the group's offsets. Choices are `NONE`, `LEFT`, `RIGHT`, `TOP`, `BOTTOM`, `TOP_LEFT`, `TOP_RIGHT`, `BOTTOM_LEFT`, and `BOTTOM_RIGHT`. Default depends on what is registered for the layer.
 
-#### Direction (Y)
+#### HOTBAR SELECTION FIX (1.20.2+)
 
-The direction that the layer is translated on the y-axis. Choices are `UP`, `NONE`, and `DOWN`. Default depends on the layer.
-
-#### Sync
-
-The string of the synced layer. Choices are generated from the registered layers. Default is set to itself.
-
-#### Texture (1.20.2+)
-
-The texture fix method. Choices are `AUTO`, `REPLACE`, `PATCH`, `NONE`. Default is `AUTO`.
+The method for how the hotbar selection indicator is fixed. Choices are `AUTO`, `REPLACE`, `PATCH`, `NONE`. Default is `AUTO`.
 
 ***
 
 ### Default Config
 
-Here is an example of the default config.
+Here is an example of the default config. It contains a default group called `Default` that moves the vanilla `hotbar` and `action_bar` layers up 2px.
 
 ```json
 {
-  "layers": {
-    "minecraft:bossbar": {
-      "displacement": {
+  "groups": {
+    "Default": {
+      "offset": {
         "x": 0,
-        "y": 0
+        "y": 2
       },
-      "direction": {
-        "x": "NONE",
-        "y": "DOWN"
-      },
-      "sync": "minecraft:bossbar"
-    },
-    "minecraft:chat": {
-      "displacement": {
-        "x": 0,
-        "y": 0
-      },
-      "direction": {
-        "x": "NONE",
-        "y": "UP"
-      },
-      "sync": "minecraft:chat"
-    },
-    "minecraft:effects": {
-      "displacement": {
-        "x": 0,
-        "y": 0
-      },
-      "direction": {
-        "x": "LEFT",
-        "y": "DOWN"
-      },
-      "sync": "minecraft:effects"
-    },
-    "minecraft:hotbar": {
-      "displacement": {
-        "x": 24,
-        "y": 24
-      },
-      "direction": {
-        "x": "NONE",
-        "y": "UP"
-      },
-      "sync": "minecraft:hotbar"
-    },
-    "minecraft:other": {
-      "displacement": {
-        "x": 0,
-        "y": 0
-      },
-      "direction": {
-        "x": "NONE",
-        "y": "NONE"
-      },
-      "sync": "minecraft:other"
-    },
-    "minecraft:players": {
-      "displacement": {
-        "x": 0,
-        "y": 0
-      },
-      "direction": {
-        "x": "NONE",
-        "y": "DOWN"
-      },
-      "sync": "minecraft:players"
-    },
-    "minecraft:sidebar": {
-      "displacement": {
-        "x": 0,
-        "y": 0
-      },
-      "direction": {
-        "x": "LEFT",
-        "y": "NONE"
-      },
-      "sync": "minecraft:sidebar"
-    },
-    "minecraft:subtitles": {
-      "displacement": {
-        "x": 0,
-        "y": 0
-      },
-      "direction": {
-        "x": "LEFT",
-        "y": "UP"
-      },
-      "sync": "minecraft:subtitles"
-    },
-    "minecraft:toasts": {
-      "displacement": {
-        "x": 0,
-        "y": 0
-      },
-      "direction": {
-        "x": "LEFT",
-        "y": "DOWN"
-      },
-      "sync": "minecraft:toasts"
+      "layers": {
+        "minecraft:action_bar": {
+          "anchor": "BOTTOM"
+        },
+        "minecraft:hotbar": {
+          "anchor": "BOTTOM"
+        }
+      }
     }
   },
-  "resource": {
-    "texture": "AUTO"
+  "settings": {
+    "hotbarSelectionFix": "AUTO"
   }
 }
 ```
