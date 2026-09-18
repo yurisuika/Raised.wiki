@@ -1,32 +1,36 @@
-### Why Does X Move Or Not?
+### The Core Of How Raised Works
 
-To be brief, some mods are moved along with vanilla elements. Those that are registered by Raised (either by the mod or automatically via the (Neo)Forge registry) will have a layer entry registered with Raised, and need to be individually configured. For deeper insight, continue reading below...
+Raised's API allows mods to register a `Layer` to give the user individual control over of their HUD's movement across the screen.
 
-***
+With vastly different vanilla overlays between versions of (Neo)Forge (and being completely non-existent on Fabric), Raised curates these into a few vanilla layers for a consistent experience across all supported versions. You may find that these may also control mod overlays as well, depending on your modloader API and version.
 
-### Compatibility
+### Fabric Automatic Compatibility
 
-Raised's API allows a mod to register a overlay layer with it so the user can control its movement across the screen. This layer may be individually controlled or synced to the movement of another layer.
+Fabric has one global render event for the entire HUD and lacks any sort of overlay registry. The way mods tend to handle rendering their HUD overlays is through injecting their render code into various places within the vanilla HUD.
 
-Several vanilla layers are registered that you may be familiar with. An additional `minecraft:other` layer catches some edge cases that are injected int he the head and tail of the main render method across all versions.
+Much the same, Raised has to inject translation calls into the vanilla HUD, and in doing so make choices of what to encapsulate.
 
-On Fabric, all vanilla layers are encapsulated in translations via mixins. Since most mods on Fabric tend to mixin to these points that correspond to their own overlay, these mod overlays are usually translated along with the vanilla HUD.
+So, mods that inject their render code at points that fall in between where Raised does will be translated along with those vanilla layers as long as they use the same matrix stack. Those that fall outside of those points cannot be moved by Raised unless support is added by the mod or via a third-party compatibility mod.
+
+An additional `minecraft:unknown` layer catches some edge cases that are injected at the head and tail of the main render method. This is a poor point to inject render code into as far as compatibility with Raised goes, as there is no clear indication of where on the screen the layer should be associated. Multiple mods that inject into these points may find themselves at odds when it comes to what the user should set the anchor point to.
+
+### (Neo)Forge Automatic Compatibility
 
 On (Neo)Forge, Raised works in several ways. Most vanilla layers are translated through the respective (Neo)Forge GUI render event (RenderGameOverlayEvent/RenderGuiOverlayEvent/RenderGuiLayerEvent). As such, any mods that render their overlays on these events will also get translated with them. Raised adds listeners that push and translate on highest priority on the `Pre` event and pops on the lowest priorty on the `Post` event (or the `Pre` event if it is cancelled).
 
 Mods that register their overlays to (Neo)Forge's registry (OverlayRegistry/RegisterGuiOverlaysEvent/RegisterGuiLayersEvent) are automatically registered to Raised's layer registry. These are then translated on the GUI layer event, except, as being registered layers, they have their own entries for the user to control.
 
-Please note that Forge has gutted its overlay events and registry since 1.20.5.
+Please note that Forge has gutted its overlay events and registry since 1.20.5. In more recent versions, Forge extends the new vanilla `LayeredDraw`, so you may register your own `ForgeLayeredDraw`. Raised captures these registrations.
 
 ***
 
-### Adding Compatibility
+### Adding Compatibility Manually
 
-Through Raised's API, a mod may get the x-axis and y-axis offsets for any layer using `getX(name)` and `getY(name)`. These return the calculated offsets from the layer's configuration (the displacement is multiplied by the direction to either make it negative, zero, or positive). If the layer is configured to be synced to another layer that is found in the config, the synced layer's displacement is used in the calculation instead.
+Through Raised's API, a mod may get the sign-mapped x-axis and y-axis offsets for any layer using `getX(...)` and `getY(...)`. These return the calculated offsets for the layer. Whatever groups the user has configured with the layer are combined into creating one master offset that you get here.
 
-While you may simply use a vanilla layer to control your own overlay's movement, it is recommended to register your layer via `register(name)`. This allows a user to individually control your overlay's movement. The register method is limited to creating a default configuration in the API for now, but you may create a layer configuration at your own risk (this is liable to change for possibly replacing the simple layer sync with a group system).
+While you may simply use a vanilla layer to control your own overlay's movement, it is recommended to register your layer via `register(name)`. This allows a user to individually control your overlay's movement. You may either simply register the layer's `Identifier` or also register a default `Anchor` for the layer (as of Raised 6.x). This is the default value that the layer has set when it is added to a group.
 
-You may optionally add a texture to identify your layer in the config screen. This is found under `raised:textures/gui/layer/<namespace>/<path>.png`. The namespace and path correspond to the ResourceLocation name of your layer.
+You may optionally add a texture to identify your layer in the config screen. This is found under `raised:textures/gui/layer/<namespace>/<path>.png`. The namespace and path correspond to the layer's `Identifier`.
 
 ***
 
@@ -45,31 +49,36 @@ if (ModList.get().isLoaded("raised")) {
 }
 ```
 
-In your compatibility class, you can register your layer with either a string or ResourceLocation.
+In your compatibility class, you can register your layer with either a string or `Identifier`. Be sure to include your mod's namespace.
+
 ```java
 public void register() {
    RaisedApi.register("my_mod:my_layer");
-   RaisedApi.register(ResourceLocation.fromNamespaceAndPath("my_mod", "my_other_layer"));
+   RaisedApi.register(Identifier.fromNamespaceAndPath("my_mod", "my_other_layer"));
 }
 ```
 
-The simplest way to integrate Raised into your rendering is to wrap your render method in a push, translate, and a pop. Call the compatibility class's methods from the aforementioned conditional.
+The simplest way to integrate Raised into your rendering is to wrap your render method in a push, translate, and a pop. Call the compatibility class' methods from the aforementioned conditional.
 
 ```java
 public void render(GuiGraphics guiGraphics) {
-   guiGraphics.pose().pushMatrix();
-   if (FabricLoader.isModLoaded("raised")) {
-      Compatibility.translate(guiGraphics);
-   }
-   ...
-   guiGraphics.pose().popMatrix();
+    guiGraphics.pose().pushMatrix();
+    if (FabricLoader.isModLoaded("raised")) {
+        Compatibility.translate(guiGraphics);
+    }
+    ...
+    guiGraphics.pose().popMatrix();
 }
 ```
 
-In your compatibility class.
+In your compatibility class, use `getX(...)` and `getY(...)` with either your layer Identifier or its string.
+
 ```java
 public void translate(GuiGraphics guiGraphics) {
-   guiGraphics.pose().translate(RaisedApi.getX("my_mod:my_layer"), RaisedApi.getY("my_mod:my_layer"));
+    int x = RaisedApi.getX("my_mod:my_layer");
+    int y = RaisedApi.getY("my_mod:my_layer");
+
+    guiGraphics.pose().translate(x, y);
 }
 ```
 
