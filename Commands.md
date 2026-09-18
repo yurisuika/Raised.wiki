@@ -1,6 +1,6 @@
 ### Commands
 
-These are Raised's commands. All modify the configuration, which may be more easily modified via the config screen.
+Raised's commands allow you to create and configure Groups and their Layers.
 
 #### Config
 
@@ -12,52 +12,80 @@ These are Raised's commands. All modify the configuration, which may be more eas
 
   * Resets the config to its default values.
 
-#### Layer
+#### Group
 
-* `/raised layer <layer> displacement x [<value>]`
+* `/raised group add <name>`
 
-  * Queries or sets the translation of the chosen element on the x-axis.
+  * Adds a group.
 
-    * **layer** : The chosen layer.
+    * **name** : Name to assign to the group.
 
-    * **value** : An integer value of the displacement of the layer on the x-axis.
+* `/raised group remove <group>`
 
-* `/raised layer <layer> displacement y [<value>]`
+  * Removes a group.
 
-  * Queries or sets the translation of the chosen element on the y-axis.
+    * **group** : The chosen group.
 
-    * **layer** : The chosen layer.
+* `/raised group rename <group> <name>`
 
-    * **value** : An integer value of the displacement of the layer on the y-axis.
+  * Rename a group.
 
-* `/raised layer <layer> direction x [<value>]`
+    * **group** : The chosen group.
 
-  * Queries or sets the translation of the chosen element on the x-axis.
+    * **name** : Name to assign to the group.
 
-    * **layer** : The chosen layer.
+* `/raised group options <group> offset x [<value>]`
 
-    * **value** : An integer value of the direction of the layer on the x-axis.
+  * Queries or sets the offset of the chosen group on the x-axis.
 
-* `/raised layer <layer> direction y [<value>]`
+    * **group** : The chosen group.
 
-  * Queries or sets the translation of the chosen element on the y-axis.
+    * **value** : An integer value of the offset of the group on the x-axis.
 
-    * **layer** : The chosen layer.
+* `/raised group options <group> offset y [<value>]`
 
-    * **value** : An integer value of the direction of the layer on the y-axis.
+  * Queries or sets the offset of the chosen group on the y-axis.
 
-* `/raised layer <layer> sync [<value>]`
+    * **group** : The chosen group.
 
-  * Queries or sets the synced layer for the chosen layer.
+    * **value** : An integer value of the offset of the group on the y-axis.
 
-    * **layer** : The chosen layer.
+* `/raised group options <group> layer`
 
-    * **value** : The synced layer.
+  * Queries the layers in the chosen group.
 
-#### Resource (1.20.2+)
+    * **group** : The chosen group.
 
-* `/raised resource texture [<value>]`
+* `/raised group options <group> layer add <layer>`
 
-  * Queries or sets the hotbar selector texture fix method.
+  * Add a layer to the chosen group
+
+    * **group** : The chosen group.
+
+    * **layer** : Layer to be added to the group.
+
+* `/raised group options <group> layer remove <layer>`
+
+  * Remove a layer from the chosen group
+
+    * **group** : The chosen group.
+
+    * **layer** : Layer to be removed from the group.
+
+* `/raised group options <group> layer options <layer> anchor [<value>]`
+
+  * Queries or sets the anchor of the chosen layer in the chosen group.
+
+    * **group** : The chosen group.
+
+    * **layer** : The chosen layer in the chosen group.
+
+    * **value** : An enum value of the anchor of the layer.
+
+#### Settings (1.20.2+)
+
+* `/raised settings hotbarSelectionFix [<value>]`
+
+  * Queries or sets the hotbar selection indicator fix method.
 
     * **value** : `auto`, `replace`, `patch`, or `none`
