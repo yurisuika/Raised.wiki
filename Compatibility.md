@@ -12,7 +12,7 @@ Much the same, Raised has to inject translation calls into the vanilla HUD, and 
 
 So, mods that inject their render code at points that fall in between where Raised does will be translated along with those vanilla layers as long as they use the same matrix stack. Those that fall outside of those points cannot be moved by Raised unless support is added by the mod or via a third-party compatibility mod.
 
-An additional `minecraft:unknown` layer catches some edge cases that are injected at the head and tail of the main render method. This is a poor point to inject render code into as far as compatibility with Raised goes, as there is no clear indication of where on the screen the layer should be associated. Multiple mods that inject into these points may find themselves at odds when it comes to what the user should set the anchor point to.
+An additional `minecraft:unknown` layer catches some edge cases that are injected at the head and tail of the main render method. This is a poor point to inject render code into as far as compatibility with Raised goes, as there is no clear indication of where on the screen the layer should be associated. Multiple mods that inject into these points may find themselves at odds when it comes to what the user should set the position point to.
 
 ### (Neo)Forge Automatic Compatibility
 
@@ -28,7 +28,7 @@ Please note that Forge has gutted its overlay events and registry since 1.20.5. 
 
 Through Raised's API, a mod may get the sign-mapped x-axis and y-axis offsets for any layer using `getX(...)` and `getY(...)`. These return the calculated offsets for the layer. Whatever groups the user has configured with the layer are combined into creating one master offset that you get here.
 
-While you may simply use a vanilla layer to control your own overlay's movement, it is recommended to register your layer via `register(name)`. This allows a user to individually control your overlay's movement. You may either simply register the layer's `Identifier` or also register a default `Anchor` for the layer (as of Raised 6.x). This is the default value that the layer has set when it is added to a group.
+While you may simply use a vanilla layer to control your own overlay's movement, it is recommended to register your layer via `register(name)`. This allows a user to individually control your overlay's movement. You may either simply register the layer's `Identifier` or also register a default `Position` for the layer (as of Raised 6.x). This is the default value that the layer has set when it is added to a group.
 
 You may optionally add a texture to identify your layer in the config screen. This is found under `raised:textures/gui/layer/<namespace>/<path>.png`. The namespace and path correspond to the layer's `Identifier`.
 
