@@ -72,15 +72,15 @@ Raised's commands allow you to create and configure Groups and their Layers.
 
     * **layer** : Layer to be removed from the group.
 
-* `/raised group options <group> layer options <layer> anchor [<value>]`
+* `/raised group options <group> layer options <layer> position [<value>]`
 
-  * Queries or sets the anchor of the chosen layer in the chosen group.
+  * Queries or sets the position of the chosen layer in the chosen group.
 
     * **group** : The chosen group.
 
     * **layer** : The chosen layer in the chosen group.
 
-    * **value** : An enum value of the anchor of the layer.
+    * **value** : An enum value of the position of the layer.
 
 #### Settings (1.20.2+)
 
