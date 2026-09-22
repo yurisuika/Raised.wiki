@@ -1,6 +1,6 @@
 ### Config Options
 
-Raised's config mainly consists of the groups that you configure. Each of these has options for the offsets of the group and the layers that the group contains. Each layer has its own anchor point to configure.
+Raised's config mainly consists of the groups that you configure. Each of these has options for the offsets of the group and the layers that the group contains. Each layer has its own position point to configure.
 
 #### Offset (X)
 
@@ -10,9 +10,9 @@ The integer amount of offset that the groups' layers are translated on the x-axi
 
 The integer amount of offset that the group's layers are translated on the y-axis. Default for a new group is `0`.
 
-#### Anchor
+#### Position
 
-The anchor point of the layer that determines the direction it moves for the group's offsets. Choices are `NONE`, `LEFT`, `RIGHT`, `TOP`, `BOTTOM`, `TOP_LEFT`, `TOP_RIGHT`, `BOTTOM_LEFT`, and `BOTTOM_RIGHT`. Default depends on what is registered for the layer.
+The position point of the layer that determines the direction it moves for the group's offsets. Choices are `NONE`, `LEFT`, `RIGHT`, `TOP`, `BOTTOM`, `TOP_LEFT`, `TOP_RIGHT`, `BOTTOM_LEFT`, and `BOTTOM_RIGHT`. Default depends on what is registered for the layer.
 
 #### HOTBAR SELECTION FIX (1.20.2+)
 
@@ -34,10 +34,10 @@ Here is an example of the default config. It contains a default group called `De
       },
       "layers": {
         "minecraft:action_bar": {
-          "anchor": "BOTTOM"
+          "position": "BOTTOM"
         },
         "minecraft:hotbar": {
-          "anchor": "BOTTOM"
+          "position": "BOTTOM"
         }
       }
     }
